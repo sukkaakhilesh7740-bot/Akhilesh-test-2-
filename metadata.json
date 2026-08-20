@@ -1,0 +1,6 @@
+{
+  "name": "Kamareddy Super Speciality Dental Hospital",
+  "description": "Comprehensive dental hospital website for Kamareddy featuring specialized dental treatments, high-volume dental and location-based keywords, online appointment booking, and clinic details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
