@@ -42,6 +42,9 @@ export interface Doctor {
   timing: string;
   image: string;
   regNumber: string;
+  phone?: string;
+  email?: string;
+  isChiefSpecialist?: boolean;
 }
 
 export interface LocationCoverage {

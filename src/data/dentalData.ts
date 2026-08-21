@@ -1,4 +1,5 @@
 import { DentalService, Doctor, LocationCoverage, PatientReview, BeforeAfterCase } from '../types';
+import drAkhileshImg from '../assets/images/dr_akhilesh_profile_1787295819574.jpg';
 
 export const CLINIC_INFO = {
   name: "Sri Sai Balaji Multi-Speciality Dental Hospital & Laser Implant Center",
@@ -548,6 +549,21 @@ export const DENTAL_SERVICES_DATA: DentalService[] = [
 ];
 
 export const DOCTORS_DATA: Doctor[] = [
+  {
+    id: "dr-akhilesh",
+    name: "Dr. Akhilesh",
+    qualifications: "BDS, MDS (Dental Specialist & Implant Surgeon)",
+    specialization: "Chief Dental Specialist, Kamareddy",
+    experienceYears: 10,
+    bio: "Lead Dental Specialist & Surgeon in Kamareddy specializing in painless single-sitting root canal treatments, Swiss & German dental implants, laser cosmetic smile designing, and comprehensive oral surgeries.",
+    availableDays: "Daily (Monday to Sunday)",
+    timing: "9:00 AM – 2:00 PM & 4:30 PM – 9:00 PM",
+    image: drAkhileshImg,
+    regNumber: "TS-DC-10948",
+    phone: "+91 94401 28990",
+    email: "sukkaakhilesh77@gmail.com",
+    isChiefSpecialist: true
+  },
   {
     id: "dr-srinivas-reddy",
     name: "Dr. Srinivas Reddy MDS (Prostho & Implantology)",
